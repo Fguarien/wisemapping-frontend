@@ -100,6 +100,8 @@
   },
   "resolutions": {
     "nx/smol-toml": "^1.7.1",
-    "nx/undici": "^7.30.0"
+    "nx/undici": "^7.30.0",
+    "tar": "8.1.12",
+    "parse5": "8.1.1"
   }
 }
